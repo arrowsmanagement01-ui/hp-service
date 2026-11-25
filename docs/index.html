@@ -1406,6 +1406,77 @@
               <li>見つけてもらうために<strong>何から整えるべきか</strong></li>
             </ul>
             <p class="diagnosis-free"><strong>費用は無料です。</strong>診断だけのご利用でも構いません。結果をお送りしたあとに、しつこい営業や勧誘をすることはありませんので、気軽にお申し込みください。</p>
+
+            <div class="aicheck" id="aiCheck">
+              <p class="aicheck-title">今すぐその場でチェック（簡易版・無料）</p>
+              <p class="aicheck-lead">ホームページのアドレスを入れると、AI検索への対応度を100点満点とランクで表示します。ChatGPT・Gemini・Claude・Perplexityなど主要AIが対象です。</p>
+              <div class="aicheck-form">
+                <input type="url" id="aiCheckUrl" placeholder="https://example.co.jp" inputmode="url" autocomplete="url" />
+                <button type="button" id="aiCheckBtn">チェックする</button>
+              </div>
+              <p class="aicheck-status" id="aiCheckStatus"></p>
+              <div class="aicheck-result" id="aiCheckResult" hidden>
+                <div class="aicheck-score-row">
+                  <div class="aicheck-score"><span id="aiScoreNum">0</span><small>点 / 100点</small></div>
+                  <div class="aicheck-rank">AI対応度ランク <strong id="aiRankVal">-</strong></div>
+                </div>
+                <div class="aicheck-cats" id="aiCats"></div>
+                <div class="aicheck-perai" id="aiPerAi"></div>
+                <p class="aicheck-note">※各AI内部の実際の順位ではなく、公開されている技術情報をもとにしたAI対応度です。点数を上げる具体的な方法は、無料相談でご案内します。</p>
+              </div>
+            </div>
+            <style>
+            .aicheck{margin:22px 0 6px;padding:20px 18px;border:1px solid rgba(240,199,94,.45);border-radius:14px;background:rgba(255,255,255,.04)}
+            .aicheck-title{font-weight:700;font-size:17px;margin:0 0 8px;color:#f0c75e}
+            .aicheck-lead{font-size:14px;line-height:1.8;margin:0 0 14px}
+            .aicheck-form{display:flex;gap:10px;flex-wrap:wrap}
+            .aicheck-form input{flex:1 1 240px;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);color:#fff;font-size:15px}
+            .aicheck-form button{padding:12px 22px;border:none;border-radius:10px;background:#f0c75e;color:#191408;font-weight:700;font-size:15px;cursor:pointer}
+            .aicheck-form button:disabled{opacity:.55;cursor:wait}
+            .aicheck-status{font-size:13px;min-height:1.4em;margin:10px 0 0;color:#f0c75e}
+            .aicheck-score-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:14px 0 6px}
+            .aicheck-score{font-size:44px;font-weight:800;line-height:1}
+            .aicheck-score small{font-size:14px;font-weight:600;margin-left:6px}
+            .aicheck-rank{font-size:15px}
+            .aicheck-rank strong{font-size:34px;color:#f0c75e;margin-left:6px}
+            .aicheck-cats{margin:12px 0}
+            .aicheck-cat{display:flex;align-items:center;gap:10px;font-size:13px;margin:6px 0}
+            .aicheck-cat .n{flex:0 0 9.5em}
+            .aicheck-cat .bar{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden}
+            .aicheck-cat .bar i{display:block;height:100%;background:#f0c75e}
+            .aicheck-cat .v{flex:0 0 3.2em;text-align:right}
+            .aicheck-perai{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+            .aicheck-perai span{font-size:12px;padding:4px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25)}
+            .aicheck-perai span.na{opacity:.55}
+            .aicheck-note{font-size:12px;line-height:1.7;opacity:.8;margin:8px 0 0}
+            </style>
+            <script>
+            (function(){
+              var btn=document.getElementById('aiCheckBtn'),inp=document.getElementById('aiCheckUrl'),st=document.getElementById('aiCheckStatus'),res=document.getElementById('aiCheckResult');
+              btn.addEventListener('click',function(){
+                var u=(inp.value||'').trim();
+                if(!u){st.textContent='ホームページのアドレスを入力してください。';return;}
+                btn.disabled=true;st.textContent='チェック中です…（10秒ほどかかります）';res.hidden=true;
+                fetch('https://hp-contact-api.arrowsmanagement01.workers.dev/api/ai-check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url:u})})
+                .then(function(r){return r.json();})
+                .then(function(j){
+                  btn.disabled=false;
+                  if(!j.success){st.textContent='取得できませんでした。アドレスをご確認のうえ、もう一度お試しください。';return;}
+                  st.textContent='';
+                  document.getElementById('aiScoreNum').textContent=j.score;
+                  document.getElementById('aiRankVal').textContent=j.rank;
+                  var cats='';
+                  j.categories.forEach(function(c){var pct=Math.round(c.score/c.max*100);cats+='<div class="aicheck-cat"><span class="n">'+c.name+'</span><span class="bar"><i style="width:'+pct+'%"></i></span><span class="v">'+c.score+'/'+c.max+'</span></div>';});
+                  document.getElementById('aiCats').innerHTML=cats;
+                  var chips='';
+                  j.perAi.forEach(function(a){if(a.score===null){chips+='<span class="na">'+a.name+'：対象外</span>';}else{chips+='<span>'+a.name+'：'+a.score+'点（'+a.rank+'）</span>';}});
+                  document.getElementById('aiPerAi').innerHTML=chips;
+                  res.hidden=false;
+                })
+                .catch(function(){btn.disabled=false;st.textContent='通信に失敗しました。時間をおいてもう一度お試しください。';});
+              });
+            })();
+            </script>
             <div class="diagnosis-cta">
               <a class="btn-cta" href="#contactForm">無料AI検索診断を申し込む</a>
               <p class="cta-note">所要時間はフォーム入力だけ。<br />結果はメールでお届けします。</p>
