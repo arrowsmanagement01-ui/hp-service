@@ -258,15 +258,26 @@
       .sec-head p{ color:var(--muted); margin:10px 0 0; }
 
       /* ---------- MAGAZINE TYPE ---------- */
-      /* 雑誌風タイポグラフィ：文節で改行し、両端をそろえ、見出しは行バランスを取る */
-      .ph{ display:inline-block; }
+      /* 改行の美しさ：一文字だけの行（孤立行）を作らない。
+         ・文節（.ph）はインラインのまま流し、ブラウザの文節単位の改行（auto-phrase）に任せる
+           （inline-block化すると文節ごとしか折れず、行末が大きく空いたり語間が間延びする）
+         ・両端揃え（justify）はやめて左揃えにし、語間が不自然に広がらないようにする
+         ・本文は text-wrap:pretty で、最後の行が短くなりすぎないよう自動で整える
+         ・見出しは balance で行ごとの長さをそろえる
+         ・それでも残る一文字改行は、末尾のスクリプトが実測して防ぐ */
+      .ph{ display:inline; }
       .keep{ white-space:nowrap; }
-      h1, h2, h3{ text-wrap:balance; font-feature-settings:"palt" 1; }
+      body{ line-break:strict; word-break:auto-phrase; }
+      h1, h2, h3, .ai-sub, .impact-band p, .ai-close p, .aud-close p{
+        text-wrap:balance; font-feature-settings:"palt" 1;
+      }
+      p, li, .bubble, summary, figcaption{
+        text-wrap:pretty; line-break:strict; word-break:auto-phrase;
+      }
       .hero .lead, .sec-head p, .card p, .ai-lead p, .bubble, .ai-chat .chat-note,
       .vs-box ul li, .reason p, .ai-risk p, .do-item p, .scene p, .plan ul li,
-      .plan-note, .step p, .work p, .faq .a p, .form-note, .thanks p, footer p{
-        text-align:justify; text-justify:inter-ideograph;
-        line-break:strict; word-break:auto-phrase;
+      .plan-note, .step p, .work p, .faq .a p, footer p{
+        text-align:left;
       }
       .sec-head p{ max-width:44em; }
       .dropcap{
@@ -318,8 +329,10 @@
       .hero-tag span{ display:inline-block; transform:skewX(8deg); }
       .hero-tag .y{ color:var(--yellow); }
       .hero h1{
-        margin:0 0 16px; font-weight:900; line-height:1.22;
-        font-size:clamp(2.2rem, 7.6vw, 4.1rem); letter-spacing:.01em;
+        margin:0 0 16px; font-weight:900; line-height:1.25;
+        /* 2行目「集客に強いホームページが持てます。」がPCで1行に収まる大きさにし、
+           「す。」だけが落ちる一文字改行を防ぐ */
+        font-size:clamp(2.05rem, 6.2vw, 3.55rem); letter-spacing:.01em;
       }
       .hero h1 .hl{
         color:#0a0a0c; background:var(--yellow);
@@ -430,7 +443,7 @@
       .ai-era-lines .yl{ color:var(--yellow); }
       .ai-era-sub{
         color:var(--muted); font-size:1.02rem; max-width:44em; margin:0 0 28px;
-        text-align:justify; text-justify:inter-ideograph; line-break:strict; word-break:auto-phrase;
+        line-break:strict; word-break:auto-phrase;
       }
       .ai-era-sub strong{ color:var(--text); }
       .ai-era-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; margin-bottom:30px; }
@@ -568,7 +581,7 @@
       .audiences{ background:var(--bg2); border-bottom:1px solid var(--line); }
       .aud-lead{
         color:var(--muted); font-size:1rem; margin:0 0 26px; max-width:46em;
-        text-align:justify; text-justify:inter-ideograph; line-break:strict; word-break:auto-phrase;
+        line-break:strict; word-break:auto-phrase;
       }
       .aud-lead strong{ color:var(--text); }
       .audiences-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
@@ -589,7 +602,7 @@
       .aud-card h3{ margin:0 0 10px; font-size:1.16rem; font-weight:900; line-height:1.45; }
       .aud-card p{
         margin:0; color:var(--muted); font-size:.95rem;
-        text-align:justify; text-justify:inter-ideograph; line-break:strict; word-break:auto-phrase;
+        line-break:strict; word-break:auto-phrase;
       }
       .aud-card p strong{ color:var(--text); }
       .aud-card p + p{ margin-top:10px; }
@@ -818,7 +831,7 @@
       .diagnosis-block h3 .rd{ color:var(--red); text-shadow:.04em .04em 0 rgba(255,212,0,.85); }
       .diagnosis-lead{
         margin:0 0 18px; color:var(--muted); font-size:1rem; max-width:46em;
-        text-align:justify; text-justify:inter-ideograph; line-break:strict; word-break:auto-phrase;
+        line-break:strict; word-break:auto-phrase;
       }
       .diagnosis-lead strong{ color:var(--text); }
       .diagnosis-list{
@@ -838,13 +851,13 @@
       .diagnosis-free{
         margin:0 0 20px; background:#1a1a10; border:1px solid #3d380f; border-radius:10px;
         padding:14px 18px; color:var(--muted); font-size:.95rem;
-        text-align:justify; text-justify:inter-ideograph; line-break:strict; word-break:auto-phrase;
+        line-break:strict; word-break:auto-phrase;
       }
       .diagnosis-free strong{ color:var(--yellow); }
       .diagnosis-cta{ display:flex; flex-wrap:wrap; align-items:center; gap:16px; }
       .diagnosis-how{
         margin:14px 0 0; color:var(--muted); font-size:.93rem;
-        text-align:justify; text-justify:inter-ideograph; line-break:strict; word-break:auto-phrase;
+        line-break:strict; word-break:auto-phrase;
       }
       .diagnosis-how strong{
         color:#0a0a0c; background:var(--yellow); padding:1px 8px; border-radius:6px; font-weight:900; white-space:nowrap;
@@ -944,6 +957,11 @@
       @media (max-width:420px){
         .steps{ grid-template-columns:1fr; }
       }
+      /* 極端に狭い画面では、まとめ置き（.keep）が横にはみ出さないよう折り返しを許可する。
+         その場合の一文字改行は末尾スクリプトの実測ガードが防ぐ */
+      @media (max-width:340px){
+        .keep{ white-space:normal; }
+      }
       @media (prefers-reduced-motion: reduce){
         html{ scroll-behavior:auto; }
         .ticker-track{ animation:none; }
@@ -960,8 +978,8 @@
     <!-- ============ HERO ============ -->
     <header class="hero">
       <div class="wrap hero-inner">
-        <p class="hero-tag"><span><span class="y">全国対応</span>｜ホームページ制作（富山・石川発）</span></p>
-        <h1><span class="hl">衝撃価格</span>で、<span class="rd">高機能</span>で、<br /><span class="keep">集客に強い</span><span class="keep">ホームページが</span>持てます。</h1>
+        <p class="hero-tag"><span><span class="y">全国対応</span>｜ホームページ制作<span class="keep">（富山・石川発）</span></span></p>
+        <h1><span class="hl">衝撃価格</span>で、<span class="rd">高機能</span>で、<br /><span class="keep">集客に強い</span><span class="keep">ホームページが</span><span class="keep">持てます。</span></h1>
         <p class="lead"><span class="ph">制作会社に頼むと</span><span class="ph">何十万円もかかる</span><span class="ph">ホームページを、</span><strong><span class="ph">自動SEO対策・</span><span class="ph">AI検索対応つき</span></strong><span class="ph">でこの価格。</span><span class="ph">対応エリアは</span><span class="ph">富山・石川だけでは</span><span class="ph">ありません。</span><span class="nation"><span class="ph">全国どこからでも、</span><span class="ph">オンラインで</span><span class="ph">ご相談・制作・公開まで</span><span class="ph">対応</span></span>します。<span class="ph">お店・会社の</span><span class="ph">集客の入口を、</span><span class="ph">無理のない負担で</span><span class="ph">持ちませんか。</span></p>
 
         <figure class="hero-photo">
@@ -1687,6 +1705,133 @@
             form.submit();
           });
         });
+      })();
+    </script>
+
+    <script>
+      // ---------- 一文字改行（孤立行）ガード ----------
+      // 本文・見出しを1文字ずつ実測し、最後の行が「す。」「た。」のように
+      // 1文字（＋句読点）だけになってしまった要素は、幅を少しずつ狭めて
+      // 前の行から文字を送り込み、最後の行に意味のある長さを持たせる。
+      // CSSの text-wrap:pretty / balance を補うための保険で、対象は
+      // 「最後の行が1文字だけ」の要素のみ。それ以外には一切触れない。
+      (function () {
+        var TARGETS = [
+          'h1', 'h2', 'h3', '.sec-head p', '.hero .lead', '.ai-era-sub',
+          '.ai-era-point p', '.card p', '.ai-lead p', '.bubble', '.chat-note',
+          '.vs-box li', '.reason p', '.ai-risk p', '.do-item p', '.aud-lead',
+          '.aud-card p', '.aud-close .sub', '.scene p', '.plan li', '.plan-note',
+          '.step p', '.work p', '.faq .a p', '.diagnosis-lead', '.diagnosis-free',
+          '.diagnosis-how', '.line-block p', 'footer p', '.cta-note',
+          '.price-box .p-note', '.plan .p-sub', 'figcaption'
+        ].join(',');
+        var PUNCT = '。．、，・：；！？!?…‥）】」』〉》”’';
+        var touched = [];
+
+        function realLen(s) {
+          var n = 0;
+          for (var i = 0; i < s.length; i++) {
+            var c = s.charAt(i);
+            if (PUNCT.indexOf(c) === -1 && !/\s/.test(c)) n++;
+          }
+          return n;
+        }
+
+        // 要素内のテキストを行ごとに集める（1文字ずつ Range で位置を測る）
+        function linesOf(el) {
+          var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+          var tops = [], texts = {}, node;
+          var range = document.createRange();
+          while ((node = walker.nextNode())) {
+            var text = node.nodeValue;
+            for (var i = 0; i < text.length; i++) {
+              var ch = text.charAt(i);
+              if (ch === '\n' || ch === '\r') continue;
+              range.setStart(node, i);
+              range.setEnd(node, i + 1);
+              var r = range.getBoundingClientRect();
+              if (!r || (r.width === 0 && r.height === 0)) continue;
+              var key = null;
+              for (var j = 0; j < tops.length; j++) {
+                if (Math.abs(tops[j] - r.top) <= 2) { key = tops[j]; break; }
+              }
+              if (key === null) { key = Math.round(r.top); tops.push(key); texts[key] = ''; }
+              texts[key] += ch;
+            }
+          }
+          tops.sort(function (a, b) { return a - b; });
+          var out = [];
+          for (var k = 0; k < tops.length; k++) out.push(texts[tops[k]]);
+          return out;
+        }
+
+        function isOrphan(el) {
+          if (!el.clientWidth || el.getClientRects().length === 0) return false;
+          var ls = linesOf(el);
+          if (ls.length < 2) return false;
+          var last = ls[ls.length - 1].replace(/\s+/g, '');
+          if (!last) return false;
+          return realLen(last) <= 1 && last.length <= 3;
+        }
+
+        function fixOne(el) {
+          var step = 0, maxStep = 9;
+          var centered = getComputedStyle(el).textAlign === 'center';
+          while (step < maxStep && isOrphan(el)) {
+            step++;
+            var pad = (step * 0.55) + 'em';
+            el.style.paddingRight = pad;
+            if (centered) el.style.paddingLeft = pad;
+            if (touched.indexOf(el) === -1) touched.push(el);
+          }
+          if (step >= maxStep && isOrphan(el)) {
+            // 狭めても直らない場合は元に戻して崩さない
+            el.style.paddingRight = '';
+            el.style.paddingLeft = '';
+          }
+        }
+
+        function run() {
+          try {
+            for (var i = 0; i < touched.length; i++) {
+              touched[i].style.paddingRight = '';
+              touched[i].style.paddingLeft = '';
+            }
+            touched = [];
+            var els = document.querySelectorAll(TARGETS);
+            for (var j = 0; j < els.length; j++) {
+              if (isOrphan(els[j])) fixOne(els[j]);
+            }
+          } catch (e) { /* 計測できない環境ではCSSのpretty/balanceに任せる */ }
+        }
+
+        var rt = null;
+        window.addEventListener('resize', function () {
+          clearTimeout(rt);
+          rt = setTimeout(run, 220);
+        });
+        // FAQを開いたときに、その回答だけ測り直す
+        var details = document.querySelectorAll('.faq details');
+        for (var d = 0; d < details.length; d++) {
+          details[d].addEventListener('toggle', function () {
+            var det = this;
+            if (!det.open) return;
+            requestAnimationFrame(function () {
+              try {
+                var p = det.querySelector('.a p');
+                if (p && isOrphan(p)) fixOne(p);
+              } catch (e) {}
+            });
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', run);
+        } else {
+          run();
+        }
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+        window.addEventListener('load', run);
       })();
     </script>
   </body>
