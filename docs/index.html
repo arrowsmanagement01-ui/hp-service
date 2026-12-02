@@ -66,6 +66,14 @@
             "unitText": "月"
           },
           "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "既存ホームページのAI検索対応",
+          "description": "今お使いのホームページをAI検索対応にするサービス。作り直し不要で、AIに選ばれやすい構造・情報へ整えます。料金は9,900円（税別）〜で、ページ数や現在の作りによって変わります。",
+          "price": "9900",
+          "priceCurrency": "JPY",
+          "availability": "https://schema.org/InStock"
         }
       ]
     }
@@ -125,6 +133,14 @@
         },
         {
           "@type": "Question",
+          "name": "今使っているホームページをAI検索対応にできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、できます。新しく作り直さなくても、今お使いのホームページにAI検索対応を加えるサービスをご用意しています。料金は9,900円（税別）〜で、ページ数や現在のサイトの作りによって変わります。まずは無料のAI検索診断で現状を確認し、お見積もりをご案内します。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "公開後の修正はどうやって頼めますか？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -173,6 +189,14 @@
               "priceCurrency": "JPY",
               "unitText": "月"
             },
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "既存ホームページのAI検索対応",
+            "description": "今お使いのホームページを、作り直さずにAI検索対応にするサービスです。料金は9,900円（税別）〜。",
+            "price": "9900",
+            "priceCurrency": "JPY",
             "availability": "https://schema.org/InStock"
           }
         ]
@@ -683,6 +707,49 @@
       }
       .plan-note strong{ color:var(--yellow); }
 
+      /* ---------- AI UPGRADE ---------- */
+      .ai-upgrade{ background:var(--bg2); border-top:1px solid var(--line); }
+      .up-card{
+        display:grid; grid-template-columns:minmax(300px, 430px) 1fr;
+        background:var(--panel); border:2px solid var(--yellow); border-radius:18px;
+        overflow:hidden; box-shadow:10px 10px 0 rgba(230,0,18,.35);
+      }
+      .up-price{
+        background:linear-gradient(180deg, #201d08, var(--panel) 82%);
+        padding:30px 28px; border-right:1px solid var(--line);
+        display:flex; flex-direction:column; align-items:flex-start;
+      }
+      .up-price .p-label{ font-weight:900; font-size:1rem; letter-spacing:.05em; margin:0 0 12px; }
+      .up-price .p-label .badge{
+        display:inline-block; background:var(--red); color:#fff; font-size:.72rem;
+        padding:2px 9px; border-radius:999px; margin-left:8px; vertical-align:2px; letter-spacing:.05em;
+      }
+      .up-price .price-num{ color:var(--yellow); margin:0; }
+      .price-num .tax{ font-size:.3em; color:var(--muted); font-weight:700; letter-spacing:0; }
+      .up-price .p-note{ color:var(--muted); font-size:.92rem; margin:12px 0 24px; }
+      .up-price .p-note strong{ color:var(--text); }
+      .up-price .btn-cta{ margin-top:auto; font-size:1.05rem; padding:15px 26px; }
+      .up-body{ padding:30px 28px; }
+      .up-body h3{ margin:0 0 8px; font-size:1.08rem; font-weight:900; }
+      .up-body h3.mt{ margin-top:24px; }
+      .up-check{ list-style:none; margin:0; padding:0; }
+      .up-check li{
+        padding:8px 0 8px 30px; position:relative; color:var(--muted); font-size:.96rem;
+        border-top:1px dashed var(--line);
+      }
+      .up-check li:first-child{ border-top:none; }
+      .up-check li::before{
+        content:""; position:absolute; left:2px; top:15px; width:16px; height:9px;
+        border-left:4px solid var(--yellow); border-bottom:4px solid var(--yellow);
+        transform:rotate(-45deg);
+      }
+      .up-check li strong{ color:var(--text); }
+      .up-note{
+        margin:20px 0 0; background:#1a1a10; border:1px solid #3d380f; border-radius:10px;
+        padding:14px 18px; color:var(--muted); font-size:.93rem;
+      }
+      .up-note strong{ color:var(--yellow); }
+
       /* ---------- FLOW ---------- */
       .flow{ background:var(--bg2); }
       .steps{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; counter-reset:step; }
@@ -932,6 +999,9 @@
         .do-list{ grid-template-columns:1fr; }
         .bubble{ max-width:100%; }
         .plans-grid{ grid-template-columns:1fr; }
+        .up-card{ grid-template-columns:1fr; }
+        .up-price{ border-right:none; border-bottom:1px solid var(--line); }
+        .up-price .btn-cta{ width:100%; }
         .steps{ grid-template-columns:1fr 1fr; }
         .scenes-grid{ grid-template-columns:1fr; }
         .audiences-grid{ grid-template-columns:1fr; }
@@ -972,7 +1042,7 @@
 
     <!-- ============ TICKER ============ -->
     <div class="ticker" aria-hidden="true">
-      <div class="ticker-track" id="tickerTrack">検索はAIに聞く時代へ<span class="sep">◆</span>AIに選ばれるホームページを<span class="sep">◆</span>衝撃価格<span class="sep">◆</span>DEEP IMPACT<span class="sep">◆</span>一括 89,800円<span class="sep">◆</span>サブスク 月々4,980円<span class="sep">◆</span>全国対応<span class="sep">◆</span>自動SEO対策・AI検索対応<span class="sep">◆</span></div>
+      <div class="ticker-track" id="tickerTrack">検索はAIに聞く時代へ<span class="sep">◆</span>AIに選ばれるホームページを<span class="sep">◆</span>衝撃価格<span class="sep">◆</span>DEEP IMPACT<span class="sep">◆</span>一括 89,800円<span class="sep">◆</span>サブスク 月々4,980円<span class="sep">◆</span>今のホームページをAI検索対応 9,900円（税別）〜<span class="sep">◆</span>全国対応<span class="sep">◆</span>自動SEO対策・AI検索対応<span class="sep">◆</span></div>
     </div>
 
     <!-- ============ HERO ============ -->
@@ -1318,6 +1388,41 @@
       </div>
     </section>
 
+    <!-- ============ AI UPGRADE ============ -->
+    <section class="ai-upgrade" id="ai-upgrade">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="en">AI UPGRADE</span>
+          <h2><span class="keep">今使っている</span><span class="keep">ホームページを、</span><br /><span class="keep">AI検索対応に</span><span class="keep">できます</span></h2>
+          <p><span class="ph">新しく作り直す</span><span class="ph">必要はありません。</span><span class="ph">今お持ちのホームページに、</span><span class="ph">AIに選ばれるための</span><span class="ph">備えを加える</span><span class="ph">サービスです。</span></p>
+        </div>
+        <div class="up-card">
+          <div class="up-price">
+            <p class="p-label">既存サイト AI検索対応<span class="badge">作り直し不要</span></p>
+            <p class="price-num">9,900<span class="yen">円</span><span class="tax">（税別）〜</span></p>
+            <p class="p-note"><span class="ph">料金は、</span><span class="ph">ページ数や</span><span class="ph">現在のサイトの作りに</span><span class="ph">よって変わります。</span><strong><span class="ph">お見積もりは</span><span class="ph">無料</span></strong><span class="ph">ですので、</span><span class="ph">まずは現状を</span><span class="ph">ご相談ください。</span></p>
+            <a class="btn-cta" href="#contact">無料で相談・見積もりする</a>
+          </div>
+          <div class="up-body">
+            <h3>こんな方におすすめです</h3>
+            <ul class="up-check">
+              <li>ホームページはあるのに、<strong>問い合わせが増えない</strong></li>
+              <li>作ったばかり・気に入っているので、<strong>作り直すのはもったいない</strong></li>
+              <li>AI検索の時代に、<strong>今のサイトのままで大丈夫か不安</strong></li>
+            </ul>
+            <h3 class="mt">対応内容</h3>
+            <ul class="up-check">
+              <li>会社名・住所・電話番号・営業時間などの<strong>基本情報を統一</strong>し、AIに正しく伝わる形に整える</li>
+              <li>お客様がAIに聞きそうな<strong>質問への答え</strong>を、ページ内に文章で用意する</li>
+              <li>見出しと構成を、<strong>AIに読みやすい構造</strong>へ見直す</li>
+              <li>会社の情報をAIが理解しやすい形（<strong>構造化データ</strong>）で設置する</li>
+            </ul>
+            <p class="up-note"><strong>まずは無料診断から。</strong><span class="ph">対応範囲は</span><span class="ph">現在のサイトの作りに</span><span class="ph">よって変わるため、</span><span class="ph">無料のAI検索診断で</span><span class="ph">現状を確認してから、</span><span class="ph">お見積もりをご案内します。</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ IMPACT BAND ============ -->
     <div class="impact-band" aria-hidden="true">
       <div class="wrap">
@@ -1398,6 +1503,10 @@
         <details>
           <summary>AI検索最適化とは何ですか？なぜ必要なのですか？</summary>
           <div class="a"><p>お客様がChatGPTやGoogleのAI回答に「おすすめのお店は？」と聞いて探す時代になり、AIに名前を挙げてもらえるかどうかが集客を左右するようになりました。AI検索最適化とは、会社の情報を正確にそろえ、お客様の質問への答えを用意し、AIに内容を正しく理解してもらえる構造でホームページを作る備えです。詳しくはこのページの「なぜ今の時代、AI検索最適化が必要なのか」のセクションでご説明しています。当社の制作には、この対応を標準で組み込んでいます。</p></div>
+        </details>
+        <details>
+          <summary>今使っているホームページをAI検索対応にできますか？</summary>
+          <div class="a"><p>はい、できます。新しく作り直さなくても、今お使いのホームページにAI検索対応を加えるサービスをご用意しています。料金は9,900円（税別）〜で、ページ数や現在のサイトの作りによって変わります。まずは無料のAI検索診断で現状を確認し、お見積もりをご案内します。</p></div>
         </details>
         <details>
           <summary>公開後の修正はどうやって頼めますか？</summary>
@@ -1543,6 +1652,7 @@
               <select id="f-type" name="type" required>
                 <option value="新規作成">新規作成（初めてホームページを持つ）</option>
                 <option value="リニューアル">リニューアル（今のサイトを作り直したい）</option>
+                <option value="AI検索対応">AI検索対応（今のホームページをAI検索対応にしたい）</option>
                 <option value="未定・相談したい">未定・相談したい</option>
               </select>
             </div>
@@ -1552,6 +1662,7 @@
                 <option value="まだ決めていない">まだ決めていない・相談したい</option>
                 <option value="一括プラン（89,800円）">一括プラン（89,800円）</option>
                 <option value="サブスクプラン（月々4,980円）">サブスクプラン（月々4,980円）</option>
+                <option value="AI検索対応（既存サイト・9,900円（税別）〜）">AI検索対応（今のサイトを対応・9,900円（税別）〜）</option>
               </select>
             </div>
             <div class="field">
@@ -1723,6 +1834,7 @@
           '.aud-card p', '.aud-close .sub', '.scene p', '.plan li', '.plan-note',
           '.step p', '.work p', '.faq .a p', '.diagnosis-lead', '.diagnosis-free',
           '.diagnosis-how', '.line-block p', 'footer p', '.cta-note',
+          '.up-note', '.up-check li', '.up-price .p-note',
           '.price-box .p-note', '.plan .p-sub', 'figcaption'
         ].join(',');
         var PUNCT = '。．、，・：；！？!?…‥）】」』〉》”’';
