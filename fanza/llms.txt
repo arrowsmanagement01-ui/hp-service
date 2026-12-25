@@ -1,6 +1,6 @@
 # FANZA特化ガイド
 
-> FANZAの動画・同人・ブックス・ライブチャット・グッズを、公式ページで確認できる価格・仕様・形式・期限で比較する18歳以上向けガイド。カテゴリまとめ5本と商品紹介記事17本を掲載。
+> FANZAの動画・同人・ブックス・ライブチャット・グッズを、公式ページで確認できる価格・仕様・形式・期限で比較する18歳以上向けガイド。カテゴリまとめ5本、商品紹介記事29本、ガイド4本を掲載。
 
 ## 編集方針
 
@@ -12,11 +12,11 @@
 
 ## カテゴリまとめ
 
-- [FANZA動画まとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/video/): ダウンロード＋ストリーミングの動画作品。紹介記事4本を価格・形式・期限で比較（2026年12月25日確認）。
-- [FANZA同人まとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/doujin/): ゲーム・コミック等の同人作品。紹介記事4本を価格・形式・期限で比較（2026年12月25日確認）。
-- [FANZAブックスまとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/books/): 電子コミック。紹介記事4本を価格・形式・期限で比較（2026年12月25日確認）。
+- [FANZA動画まとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/video/): ダウンロード＋ストリーミングの動画作品。紹介記事7本を価格・形式・期限で比較（2026年12月25日確認）。
+- [FANZA同人まとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/doujin/): ゲーム・コミック等の同人作品。紹介記事7本を価格・形式・期限で比較（2026年12月25日確認）。
+- [FANZAブックスまとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/books/): 電子コミック。紹介記事7本を価格・形式・期限で比較（2026年12月25日確認）。
 - [FANZAライブチャットまとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/livechat/): ライブチャットサービス。紹介記事1本を価格・形式・期限で比較（2026年12月25日確認）。
-- [FANZAグッズまとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/goods/): フィギュア等の通販商品。紹介記事4本を価格・形式・期限で比較（2026年12月25日確認）。
+- [FANZAグッズまとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/goods/): フィギュア等の通販商品。紹介記事7本を価格・形式・期限で比較（2026年12月25日確認）。
 
 ## 商品紹介記事
 
@@ -51,6 +51,39 @@
 - [ウザ可愛い後輩バニーちゃん（1/6スケールフィギュア・予約商品）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/fig-2612071736251/): 価格 28,600円（税込）・送料無料（2026年12月25日確認）。フィギュア・グッズ人気商品・週間3位表示（2026年12月25日確認）。
 - [女帝ヴェグナリア（1/6スケールフィギュア・予約商品）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/fig-2612111704231/): 価格 27,500円（税込）・送料無料（2026年12月25日確認）。フィギュア・グッズ人気商品・週間1位表示（2026年12月25日確認）。
 - [星乃きらり（1/6スケールフィギュア・予約商品）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/fig-2612151124151/): 価格 30,800円（税込）・送料無料（2026年12月25日確認）。フィギュア・グッズ人気商品・週間5位表示（2026年12月25日確認）。オンライン購入特典としてイラストポストカードの表示があります。
+
+## ガイド
+
+- [FANZA月額見放題（FANZA TV・plus・VRch）料金比較](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/svod/): FANZA TVは月額3,980円（税込）、FANZA TV plusは月額8,980円（税込）、VRch単体は月額2,800円（税込）と表示されています（2026年12月25日確認）。初回登録7日間無料の表示があります。
+- [FANZA VR（VRch）料金・対応機器・視聴方法](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/vr/): VRchは月額2,800円（税込）、初回7日間無料、対象7,000本以上と表示されています（2026年12月25日確認）。見放題・ダウンロード視聴の表示があり、単品購入も併存します。
+- [FANZAゲーム 基本無料と遊び放題の料金](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/games/): FANZAゲームは登録無料・基本無料と表示されています（2026年12月25日確認）。GAME遊び放題は4,000本以上・30日2,980円（税込）・7日間無料の表示があります。
+- [FANZAセール・クーポンまとめ（実施中と期限）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/sale-coupon/): 実施中の表示として、動画「年末年始セール50%OFF 第7弾」は2026年12月28日9:59まで、同人「FANZA冬の同人祭 最大99%OFF」は2027年2月1日11:59までと表示されています（2026年12月25日確認）。期限は変わる場合があるため、購入前に公式ページで最新情報をご確認ください。
+
+## 追加の商品紹介記事（2026年12月25日確認）
+
+### FANZA動画
+
+- [いつでも使えるオナホ後輩 依本しおり](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/sqte-633/): 価格 4Kダウンロード＋ストリーミング（無期限）1,480円（税込）／HD無期限1,380円（税込）／ダウンロード1,280円（税込）／HDストリーミング7日間300円（税込）（2026年12月25日確認）。動画月間ランキング1位表示（2026年12月25日確認）。
+- [いつでもどこでも呼びつけたらすぐに駆け付ける 抱き心地最高の都合のいい地味セフレ 羽月乃蒼](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/mkmp-660/): 価格 HDダウンロード＋ストリーミング（無期限）950円（税込）／ダウンロード580円（税込）／HDストリーミング7日間300円（税込）（2026年12月25日確認）。動画月間ランキング2位表示（2026年12月25日確認）。
+- [風俗面接SEX盗撮 本番推奨風俗店の面接→SEX体験講習パーフェクト流出！！ ＃002 面接シロウト 4名245分](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/nekk-005/): 価格 4K（無期限）1,480円（税込）／HD（無期限）980円（税込）／ダウンロード590円（税込）／HDストリーミング7日間300円（税込）（2026年12月25日確認）。動画月間ランキング3位表示（2026年12月25日確認）。
+
+### FANZA同人
+
+- [バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/d-783660/): 価格 990円（通常1,430円、31%OFF）（2026年12月25日確認）。同人人気ランキング（24時間）5位表示（2026年12月25日確認）。価格の税込表記は公式ページで確認できませんでした。
+- [湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/d-850648/): 価格 1,485円（通常2,970円、50%OFF）（2026年12月25日確認）。同人人気ランキング（24時間）6位表示（2026年12月25日確認）。価格の税込表記は公式ページで確認できませんでした。
+- [【FANZA限定】ド田舎兄妹_アペンドコンプリートセット](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/d-763930/): 価格 300円（通常6,600円、95%OFF）（2026年12月25日確認）。同人人気ランキング（24時間）7位表示（2026年12月25日確認）。価格の税込表記は公式ページで確認できませんでした。
+
+### FANZAブックス
+
+- [おふろであそぼ！〜泡のお姫様Part2〜【デジタル特装版】](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/books-ofuro-part2/): 価格 1,669円（税込）（2026年12月25日確認）。ブックス日間シリーズランキング5位表示（2026年12月25日確認）。
+- [性欲つよつよ 【デジタル特装版】](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/k568agotp02611/): 価格 539円（税込）（通常1,738円、69%OFF）（2026年12月25日確認）。ブックス日間シリーズランキング6位表示（2026年12月25日確認）。
+- [ぜんぶちち【デジタル版限定おまけ付き】](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/b915awnmg04046/): 価格 1,540円（税込）（2026年12月25日確認）。ブックス日間シリーズランキング7位表示（2026年12月25日確認）。
+
+### FANZAグッズ
+
+- [女月かえで メイドバニーVer.（1/4スケールフィギュア）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/fig-2610141525001/): 価格 39,600円（税込）（2026年12月25日確認）。フィギュア週間ランキング4位表示（2026年12月25日確認）。ただし公式ページでは「予約終了」と表示されており、現在は予約できません。
+- [黒羽さき ダイナーVer.（1/4スケールフィギュア）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/fig-2610071457101/): 価格 39,600円（税込）（2026年12月25日確認）。フィギュア週間ランキング5位表示（2026年12月25日確認）。ただし公式ページでは「予約終了」（2026年12月23日までだった表示）で、現在は予約できません。
+- [繁殖用メスウサギ『凜ちゃん』 illustration by Jewel 1/6完成品フィギュア 通常Ver.](https://arrowsmanagement01-ui.github.io/hp-service/fanza/review/fig-2612141718401/): 価格 25,168円（税込）（参考価格28,600円、12%OFF表示）（2026年12月25日確認）。フィギュア週間ランキング6位表示（2026年12月25日確認）。
 
 ## サイト情報
 
