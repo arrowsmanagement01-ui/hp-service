@@ -119,3 +119,13 @@
 - トップ: https://arrowsmanagement01-ui.github.io/hp-service/fanza/
 - サイトマップ: https://arrowsmanagement01-ui.github.io/hp-service/sitemap.xml
 - 編集方針・広告表記: https://arrowsmanagement01-ui.github.io/hp-service/fanza/#policy
+
+## ランキング・まとめ
+
+- [総合ランキング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [FANZA動画ランキング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/video/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [FANZA同人ランキング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/doujin/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [FANZAブックスランキング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/books/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [FANZAグッズランキング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/goods/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [セール中まとめ（期限順）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/sale/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [価格帯別まとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/price/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
