@@ -208,7 +208,6 @@
 - [無料動画一覧](https://arrowsmanagement01-ui.github.io/hp-service/fanza/free-video/): FANZA公式の無料サンプル動画32本を写真・タイトル付きで一覧表示（クリック再生の公式プレイヤー埋め込み）。
 - [タグ一覧](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/): 紹介記事95本を趣味・テーマ別タグで探せる一覧。
 - [サイト内検索](https://arrowsmanagement01-ui.github.io/hp-service/fanza/search/): タイトル・タグ検索と人気順・価格順・セール順の並び替え。
-- [1,000円以下](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/under-1000/): 紹介記事37本（お気に入り数順、価格・セール期限つき）。
 - [セール中](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/sale/): 紹介記事37本（お気に入り数順、価格・セール期限つき）。
 - [長時間・大ボリューム](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/long/): 紹介記事35本（お気に入り数順、価格・セール期限つき）。
 - [FANZA動画](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/video/): 紹介記事32本（お気に入り数順、価格・セール期限つき）。
@@ -233,6 +232,7 @@
 - [総集編・セット](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/set/): 紹介記事4本（お気に入り数順、価格・セール期限つき）。
 - [VR対応](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/vr/): 紹介記事4本（お気に入り数順、価格・セール期限つき）。
 - [催眠テーマ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/saimin/): 紹介記事3本（お気に入り数順、価格・セール期限つき）。
+- [1,000円以下](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/under-1000/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
 - [幼馴染](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/osananajimi/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
 - [メイド](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/maid/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
 - [素人・モニタリング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/shirouto/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
