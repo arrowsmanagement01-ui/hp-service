@@ -160,6 +160,37 @@
 - [FANZA月額見放題と単品購入の比較（料金の考え方）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/svod-compare/): FANZA TVは月額3,980円（税込）、plusは月額8,980円（税込）、VRch単体は月額2,800円（税込）と表示されています（2026年12月25日確認）。単品購入は作品ごとに価格が異なります。月に何本見るかで比べるのが基本です。
 - [FANZA価格帯で選ぶガイド（1,000円以下・3,000円以下・3,001円以上）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/price-guide/): 当サイトの紹介記事は代表価格で価格帯別に分けられます。予算を決めてから価格帯別まとめで比べ、セール期限と仕様を公式ページで確認する手順を整理しました（2026年12月26日整理）。
 
+## 趣味・タグで探す（2026年12月26日追加）
+
+- [タグ一覧](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/): 紹介記事68本を趣味・テーマ別タグで探せる一覧。
+- [サイト内検索](https://arrowsmanagement01-ui.github.io/hp-service/fanza/search/): タイトル・タグ検索と人気順・価格順・セール順の並び替え。
+- [1,000円以下](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/under-1000/): 紹介記事20本（お気に入り数順、価格・セール期限つき）。
+- [FANZA同人](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/doujin/): 紹介記事17本（お気に入り数順、価格・セール期限つき）。
+- [FANZA動画](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/video/): 紹介記事17本（お気に入り数順、価格・セール期限つき）。
+- [FANZAグッズ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/goods/): 紹介記事17本（お気に入り数順、価格・セール期限つき）。
+- [FANZAブックス](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/books/): 紹介記事16本（お気に入り数順、価格・セール期限つき）。
+- [FANZA限定・特装版](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/limited/): 紹介記事12本（お気に入り数順、価格・セール期限つき）。
+- [人気・お気に入り多数](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/popular/): 紹介記事11本（お気に入り数順、価格・セール期限つき）。
+- [フィギュア](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/figure/): 紹介記事11本（お気に入り数順、価格・セール期限つき）。
+- [彼女・恋愛](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/love/): 紹介記事8本（お気に入り数順、価格・セール期限つき）。
+- [お姉さん・熟女](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/onesan/): 紹介記事6本（お気に入り数順、価格・セール期限つき）。
+- [温泉・旅行](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/onsen/): 紹介記事5本（お気に入り数順、価格・セール期限つき）。
+- [異世界・ファンタジー](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/fantasy/): 紹介記事5本（お気に入り数順、価格・セール期限つき）。
+- [予約受付中](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/preorder/): 紹介記事5本（お気に入り数順、価格・セール期限つき）。
+- [教師・キャスター等のお仕事系](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/work/): 紹介記事5本（お気に入り数順、価格・セール期限つき）。
+- [バニー](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/bunny/): 紹介記事5本（お気に入り数順、価格・セール期限つき）。
+- [寝取られ・NTR](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/ntr/): 紹介記事4本（お気に入り数順、価格・セール期限つき）。
+- [人妻・奥さん](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/hitozuma/): 紹介記事4本（お気に入り数順、価格・セール期限つき）。
+- [総集編・セット](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/set/): 紹介記事3本（お気に入り数順、価格・セール期限つき）。
+- [長時間・大ボリューム](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/long/): 紹介記事3本（お気に入り数順、価格・セール期限つき）。
+- [催眠テーマ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/saimin/): 紹介記事3本（お気に入り数順、価格・セール期限つき）。
+- [新人・デビュー](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/debut/): 紹介記事3本（お気に入り数順、価格・セール期限つき）。
+- [幼馴染](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/osananajimi/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
+- [メイド](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/maid/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
+- [素人・モニタリング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/shirouto/): 紹介記事2本（お気に入り数順、価格・セール期限つき）。
+- [アニメ・ボイス](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/anime-voice/): 紹介記事1本（お気に入り数順、価格・セール期限つき）。
+- [FANZAライブチャット](https://arrowsmanagement01-ui.github.io/hp-service/fanza/tag/livechat/): 紹介記事1本（お気に入り数順、価格・セール期限つき）。
+
 ## サイト情報
 
 - トップ: https://arrowsmanagement01-ui.github.io/hp-service/fanza/
