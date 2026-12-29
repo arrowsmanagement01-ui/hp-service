@@ -20,3 +20,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://arrowsmanagement01-ui.github.io/hp-service/sitemap.xml
+Sitemap: https://arrowsmanagement01-ui.github.io/hp-service/fanza/sitemap.xml
