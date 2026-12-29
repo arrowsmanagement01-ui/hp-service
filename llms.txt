@@ -356,4 +356,11 @@
 - [FANZAグッズランキング](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/goods/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
 - [セール中まとめ（期限順）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/sale/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
 - [価格帯別まとめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/ranking/price/): 紹介記事の公式表示データ（お気に入り数・評価件数・価格・セール期限）で並べたまとめ（2026年12月25日確認）。
+- [FANZA無料動画おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/free-video-osusume/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
+- [FANZA同人おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/doujin-osusume/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
+- [FANZA無料動画おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/free-video-osusume/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
+- [FANZA同人おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/doujin-osusume/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
 - [新着フィード（Atom）](https://arrowsmanagement01-ui.github.io/hp-service/fanza/feed.xml): 紹介記事155本と無料動画77本の新着・更新を配信。
+- [FANZA 1000円以下おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/cheap-1000/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
+- [FANZA無料動画おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/free-video-osusume/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
+- [FANZA同人おすすめ](https://arrowsmanagement01-ui.github.io/hp-service/fanza/guide/doujin-osusume/): 公式価格・お気に入り数をもとに比べるガイド（未購入・公式情報に基づく紹介）。
